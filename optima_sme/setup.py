@@ -12,12 +12,23 @@ CUSTOM_FIELDS = {
 		},
 		{
 			"bold": 1,
-			"fieldname": "osme_shift_posttime",
-			"fieldtype": "Datetime",
-			"label": "Shift Posttime",
-			"insert_after": "optima_sme_section",
-		},
+            "fieldname": "osme_shift_posttime",
+            "fieldtype": "Datetime",
+            "label": "Shift Posttime",
+            "insert_after": "optima_sme_section",
+        },
+        
 	],
+	# ─ Sales Invoice 
+	"Sales Invoice": [
+		{
+			"fieldname": "osme_shift",
+			"label": "Shift",
+            "fieldtype": "Data",
+            "insert_after": "project",
+            "description": "Shift code",
+        }
+    ],
 }
 
 def after_install():
