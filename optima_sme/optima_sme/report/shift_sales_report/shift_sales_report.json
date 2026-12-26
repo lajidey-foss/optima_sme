@@ -1,0 +1,30 @@
+{
+ "add_total_row": 1,
+ "creation": "2026-12-26 00:00:00.000000",
+ "doctype": "Report",
+ "is_standard": "Yes",
+ "modified": "2026-12-26 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Optima Sme",
+ "name": "Shift Sales Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Sales Invoice",
+ "report_name": "Shift Sales Report",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "Sales User"
+  },
+  {
+   "role": "Sales Manager"
+  },
+  {
+   "role": "Accounts User"
+  },
+  {
+   "role": "Accounts Manager"
+  }
+ ],
+ "timeout": 0
+}
