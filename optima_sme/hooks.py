@@ -83,7 +83,8 @@ app_license = "mit"
 # ------------
 
 # before_install = "optima_sme.install.before_install"
-# after_install = "optima_sme.install.after_install"
+after_install = "optima_sme.setup.after_install"
+after_migrate = "optima_sme.setup.after_migrate"
 
 # Uninstallation
 # ------------
